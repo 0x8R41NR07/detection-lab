@@ -11,5 +11,5 @@ Built during Sprint-30, a 30-day hands-on security sprint.
 | `lab/` | Lab setup: Windows audit policy, AD lab notes |
 | `reports/` | Pentest report PDF (coming) |
 
-- Write-ups: https://braindump.0x8r41nr07.xyz/series/sprint-30
+- The detections explained, each tested with a real attack: https://braindump.0x8r41nr07.xyz/series/projects
 - Lab build guide: https://braindump.0x8r41nr07.xyz/my-infosec-homelab
